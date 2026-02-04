@@ -1,0 +1,13 @@
+jax
+flashbax
+flax
+optax
+agent
+jumanji
+mctx
+rlax
+wandb
+chex
+numpy
+matplotlib
+plotly
